@@ -166,3 +166,60 @@ footer a:hover{color:var(--accent)}
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
+
+
+/* Multi-page portfolio system */
+.nav-links a[aria-current="page"]{color:var(--accent)}
+.page-hero{max-width:1280px;margin:0 auto;padding:105px 36px 55px;position:relative}
+.page-hero h1{font-size:clamp(48px,7vw,78px);line-height:1.04;letter-spacing:-.06em;margin:0 0 22px}
+.page-hero h1 span,.overview-heading h2 span,.home-contact h2 span,.skills-note h2 span,.education-feature h2 span,.about-page-grid h2 span,.subpage-heading span{color:var(--accent)}
+.page-lead{max-width:650px;color:var(--muted);font-size:15px;line-height:1.9;margin:0}
+.page-section{padding-top:45px}
+.home-hero{min-height:660px}
+.home-overview{max-width:1210px;margin:0 auto;padding:75px 36px 100px;display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;border-top:1px solid var(--line)}
+.overview-heading h2,.home-contact h2,.skills-note h2,.about-page-grid h2,.subpage-heading{font-size:clamp(38px,5vw,58px);line-height:1.08;letter-spacing:-.055em;margin:0}
+.overview-links{border-top:1px solid var(--line)}
+.overview-links a{display:grid;grid-template-columns:48px 1fr 25px;gap:14px;align-items:center;padding:20px 4px;border-bottom:1px solid var(--line);transition:padding .2s,color .2s}
+.overview-links a:hover{padding-left:12px;color:var(--accent)}
+.overview-number{font:11px 'DM Mono';color:var(--accent)}
+.overview-links b{display:block;font-size:14px}
+.overview-links small{display:block;color:var(--muted);font-size:11px;margin-top:4px}
+.overview-links i{font-style:normal;color:var(--accent);font-size:18px}
+.home-contact{padding:90px 24px 105px;text-align:center;border-top:1px solid var(--line);background:radial-gradient(ellipse at 50% 100%,#28351e55,transparent 65%)}
+.home-contact h2{margin-bottom:28px}
+.site-footer{max-width:1210px;margin:0 auto;padding:26px 36px;display:flex;justify-content:space-between;align-items:center;gap:15px;border-top:1px solid var(--line);font:10px 'DM Mono';color:#75808b}
+.site-footer a:hover{color:var(--accent)}
+.education-feature{display:flex;align-items:center;gap:36px;padding:42px;border:1px solid var(--line);border-radius:14px;background:linear-gradient(140deg,#151e1a,#10151b);max-width:900px}
+.education-mark{width:100px;height:100px;flex:0 0 100px;display:grid;place-items:center;border:1px solid #728c58;border-radius:16px;color:#e4f5d0;font:800 25px 'DM Mono';box-shadow:inset 0 0 35px #b5f36a0b}
+.education-mark span{color:var(--accent)}
+.education-feature h2{font-size:clamp(24px,4vw,38px);line-height:1.2;letter-spacing:-.04em;margin:8px 0 12px}
+.education-feature p,.education-context p{color:var(--muted);font-size:13px;line-height:1.9;margin:0}
+.education-context{max-width:700px;padding:42px 0 10px}
+.education-context h3{font-size:18px;margin:0 0 10px}
+.skills-note{margin-top:55px;padding:40px;border:1px solid var(--line);border-radius:12px;background:linear-gradient(140deg,#141b19,#0e1318)}
+.skills-note h2{font-size:clamp(32px,4vw,46px)}
+.skills-note p{max-width:650px;color:var(--muted);font-size:13px;line-height:1.9}
+.about-page-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px}
+.about-page-grid .about-copy p{margin-top:0;margin-bottom:22px}
+.subpage-heading{margin-bottom:30px}
+.contact-panel{max-width:650px;padding:38px;border:1px solid var(--line);border-radius:12px;background:linear-gradient(145deg,#151d19,#10151b)}
+.contact-panel h2{font-size:34px;margin:5px 0}
+.contact-panel p,.contact-note{font-size:13px;line-height:1.9;color:var(--muted)}
+.contact-note{margin-top:24px}
+@media(max-width:850px){
+ .page-hero{padding:75px 22px 35px}
+ .home-overview{grid-template-columns:1fr;gap:30px;padding:65px 22px 75px}
+ .page-section{padding-top:35px}
+ .about-page-grid{grid-template-columns:1fr;gap:25px}
+ .site-footer{padding:24px 22px;flex-wrap:wrap}
+}
+@media(max-width:520px){
+ .page-hero{padding:62px 20px 28px}
+ .page-hero h1{font-size:47px}
+ .page-lead{font-size:13px}
+ .home-hero{padding:62px 20px 50px}
+ .education-feature{padding:24px;align-items:flex-start;flex-direction:column;gap:22px}
+ .education-mark{width:72px;height:72px;flex-basis:72px}
+ .skills-note,.contact-panel{padding:25px}
+ .site-footer{margin:0 20px;padding:22px 0;flex-direction:column;align-items:flex-start}
+}
