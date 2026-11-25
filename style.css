@@ -130,3 +130,9 @@ footer span,footer>a:last-child{font:9px 'DM Mono';color:#75808b}
  .contact{padding:85px 20px}.contact h2{font-size:47px}
  footer{margin:0 20px;padding:22px 0}
 }
+
+
+/* Profile and education */
+.education-card{margin-top:30px;padding:22px 24px;border:1px solid var(--line);border-radius:12px;background:linear-gradient(145deg,#121920,#0d1116);max-width:480px}
+.education-card h3{font-size:16px;line-height:1.55;margin:4px 0 8px;color:#e8edf1}
+.education-card p{font-size:11px;color:var(--muted);margin:0}
