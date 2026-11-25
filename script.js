@@ -7,33 +7,19 @@ if (menuButton && navigation) {
     menuButton.setAttribute("aria-label", "Open navigation");
     navigation.classList.remove("is-open");
   };
-
   menuButton.addEventListener("click", () => {
-    const isOpen = menuButton.getAttribute("aria-expanded") === "true";
-    menuButton.setAttribute("aria-expanded", String(!isOpen));
-    menuButton.setAttribute("aria-label", isOpen ? "Open navigation" : "Close navigation");
-    navigation.classList.toggle("is-open", !isOpen);
+    const open = menuButton.getAttribute("aria-expanded") === "true";
+    menuButton.setAttribute("aria-expanded", String(!open));
+    menuButton.setAttribute("aria-label", open ? "Open navigation" : "Close navigation");
+    navigation.classList.toggle("is-open", !open);
   });
-
-  navigation.querySelectorAll('a[href^="#"]').forEach(link => {
-    link.addEventListener("click", closeMenu);
-  });
-
-  document.addEventListener("keydown", event => {
-    if (event.key === "Escape") closeMenu();
-  });
-
+  navigation.querySelectorAll("a").forEach(link => link.addEventListener("click", closeMenu));
+  document.addEventListener("keydown", event => { if (event.key === "Escape") closeMenu(); });
   document.addEventListener("click", event => {
     if (!navigation.contains(event.target) && !menuButton.contains(event.target)) closeMenu();
   });
 }
-
-document.querySelectorAll('a[href^="#"]').forEach(link => {
-  link.addEventListener("click", event => {
-    const target = document.querySelector(link.getAttribute("href"));
-    if (target) {
-      event.preventDefault();
-      target.scrollIntoView({ behavior: "smooth", block: "start" });
-    }
-  });
+const currentFile = location.pathname.split("/").pop() || "index.html";
+document.querySelectorAll(".nav-links a").forEach(link => {
+  if (link.getAttribute("href") === currentFile) link.setAttribute("aria-current", "page");
 });
