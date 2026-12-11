@@ -531,3 +531,9 @@ img, svg { max-width: 100%; }
   .contact-method-icon { width: 36px; height: 36px; }
   .contact-method strong { font-size: 12px; }
 }
+
+/* About page portrait */
+.about-intro { display:flex; align-items:center; justify-content:space-between; gap:38px; max-width:900px; }
+.about-intro .page-lead { flex:1; }
+.about-portrait { display:block; width:clamp(150px,22vw,230px); aspect-ratio:1; flex:0 0 auto; object-fit:cover; object-position:center 35%; border:1px solid #52634a; border-radius:14px; box-shadow:0 18px 55px #0008,0 0 35px #b5f36a12; }
+@media (max-width:600px) { .about-intro { align-items:flex-start; flex-direction:column-reverse; gap:24px; } .about-portrait { width:min(100%,210px); } }
